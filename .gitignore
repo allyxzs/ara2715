@@ -1,0 +1,36 @@
+# ARA 2715 — Tracker · Reptiles
+# Local-first: keep personal field data and exports out of git
+*.local
+*.export.json
+field-notes/
+photos/
+*.gpx
+.DS_Store
+Thumbs.db
+node_modules/
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+*.log
+coverage/
+dist/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
